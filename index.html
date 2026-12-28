@@ -7,9 +7,17 @@
             font-family: Arial, sans-serif;
             text-align: center;
             background-color: blue;
+            color: white;
+         }
+         h1, h2 {
+            color: white;
          }
          #acceleration {
             margin-top: 20px;
+         }
+         .bar-wrapper {
+            display: inline-block;
+            text-align: center;
          }
          .bar {
             width: 30px;
@@ -18,6 +26,11 @@
             display: inline-block;
             background-color: lightgray;
             transition: all 0.2s ease;
+         }
+         .bar-label {
+            margin-top: -5px;
+            font-size: 0.85em;
+            color: white;
          }
          .bar-value {
             height: 100%;
@@ -35,14 +48,23 @@
        <h1>deeemo</h1>
       <h1>Current Linear Acceleration</h1>
       <div id="acceleration">
-         <div class="bar">
-            <div id="x-bar" class="bar-value"></div>
+         <div class="bar-wrapper">
+            <div class="bar">
+               <div id="x-bar" class="bar-value"></div>
+            </div>
+            <div class="bar-label">X</div>
          </div>
-         <div class="bar">
-            <div id="y-bar" class="bar-value"></div>
+         <div class="bar-wrapper">
+            <div class="bar">
+               <div id="y-bar" class="bar-value"></div>
+            </div>
+            <div class="bar-label">Y</div>
          </div>
-         <div class="bar">
-            <div id="z-bar" class="bar-value"></div>
+         <div class="bar-wrapper">
+            <div class="bar">
+               <div id="z-bar" class="bar-value"></div>
+            </div>
+            <div class="bar-label">Z</div>
          </div>
       </div>
       <div id="speed">
